@@ -50,6 +50,9 @@ const translations = {
     projects: "Projetos",
     contact: "Contacto",
 
+    education_title: "Formação",
+    education_subtitle: "Qualificações e certificações básicas",
+
     skill_0_title: "Ciência de Dados e Inteligência Artificial",
     skill_0_desc_0:
       "⚡ Desenvolvimento de sites Web responsivos utilizando frameworks como Bootstrap.",

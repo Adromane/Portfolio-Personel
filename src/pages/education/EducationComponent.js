@@ -12,6 +12,7 @@ import "./EducationComponent.css";
 import { Fade } from "react-reveal";
 
 class Education extends Component {
+  static contextType = LanguageContext;
   render() {
     const theme = this.props.theme;
     return (
@@ -32,7 +33,7 @@ class Education extends Component {
                   Formation
                 </h1>
                 <h3 className="heading-sub-text" style={{ color: theme.text }}>
-                Qualifications et certifications de base
+                  Qualifications et certifications de base
                 </h3>
                 <CompetitiveSites logos={competitiveSites.competitiveSites} />
               </div>

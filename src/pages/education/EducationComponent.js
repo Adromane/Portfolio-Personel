@@ -11,10 +11,19 @@ import { certifications } from "../../portfolio";
 import "./EducationComponent.css";
 import { Fade } from "react-reveal";
 
+// 1. Importer LanguageContext
+import { LanguageContext } from "../../contexts/LanguageContext";
+
 class Education extends Component {
+  // 2. Ajouter cette ligne juste avant render()
   static contextType = LanguageContext;
+
   render() {
     const theme = this.props.theme;
+
+    // 3. Récupérer la fonction t
+    const { t } = this.context;
+
     return (
       <div className="education-main">
         <Header theme={this.props.theme} />
@@ -22,28 +31,30 @@ class Education extends Component {
           <Fade bottom duration={2000} distance="40px">
             <div className="heading-div">
               <div className="heading-img-div">
-                {/* <img
-									src={require("../../assests/images/Formation.svg")}
-									alt=""
-								/> */}
                 <EducationImg theme={theme} />
               </div>
               <div className="heading-text-div">
+                {/* 4. Utiliser t() pour traduire les titres */}
                 <h1 className="heading-text" style={{ color: theme.text }}>
-                  Formation
+                  {t("education_title")}
                 </h1>
+
                 <h3 className="heading-sub-text" style={{ color: theme.text }}>
-                  Qualifications et certifications de base
+                  {t("education_subtitle")}
                 </h3>
+
                 <CompetitiveSites logos={competitiveSites.competitiveSites} />
               </div>
             </div>
           </Fade>
+
           <Educations theme={this.props.theme} />
+
           {certifications.certifications.length > 0 ? (
             <Certifications theme={this.props.theme} />
           ) : null}
         </div>
+
         <Footer theme={this.props.theme} />
         <TopButton theme={this.props.theme} />
       </div>

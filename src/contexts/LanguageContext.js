@@ -91,6 +91,9 @@ const translations = {
     projects: "Projects",
     contact: "Contact",
 
+    education_title: "Education",
+    education_subtitle: "Basic qualifications and certifications",
+
     skill_0_title: "Data Science & Artificial Intelligence",
     skill_0_desc_0:
       "⚡ Development of responsive websites using frameworks such as Bootstrap.",

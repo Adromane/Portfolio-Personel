@@ -60,7 +60,10 @@ class SkillSection extends Component {
                           color: theme.secondaryText,
                         }}
                       >
-                        {t(`skill_${index}_desc_${i}`)}
+                        {t(`skill_${index}_desc_${i}`) ===
+                        `skill_${index}_desc_${i}`
+                          ? skillSentence
+                          : t(`skill_${index}_desc_${i}`)}
                       </p>
                     ))}
                   </div>

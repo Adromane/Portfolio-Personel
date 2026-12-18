@@ -50,6 +50,7 @@ const translations = {
     experience: "Experiência",
     projects: "Projetos",
     contact: "Contacto",
+    visit_website: "Visitar o site",
 
     education_title: "Formação",
     education_subtitle: "Qualificações e certificações básicas",

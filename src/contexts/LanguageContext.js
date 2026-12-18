@@ -92,6 +92,7 @@ const translations = {
     experience: "Experience",
     projects: "Projects",
     contact: "Contact",
+    visit_website: "Visit Website",
 
     education_title: "Education",
     education_subtitle: "Basic qualifications and certifications",

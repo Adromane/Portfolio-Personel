@@ -377,7 +377,8 @@ const degrees = {
         "⚡Developed and implemented Web applications using HTML, CSS and JavaScript, as well as Back-end features using PHP and MySQL.",
       ],
 
-      website_link: "https://www.st-michel.sn/",
+      website_link:
+        "https://www.au-senegal.com/complexe-saint-michel-ucao,3387.html",
     },
   ],
 };

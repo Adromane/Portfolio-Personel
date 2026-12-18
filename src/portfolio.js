@@ -333,7 +333,8 @@ const degrees = {
         "⚡Developed knowledge of database management systems, including SQL, Oracle and MySQL, as well as teamwork and collaboration.",
       ],
 
-      website_link: "https://www.st-michel.sn/",
+      website_link:
+        "https://www.au-senegal.com/complexe-saint-michel-ucao,3387.html",
     },
 
     {

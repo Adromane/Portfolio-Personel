@@ -55,6 +55,7 @@ const translations = {
 
     education_title: "Formação",
     education_subtitle: "Qualificações e certificações básicas",
+    degrees_title: "Diplomas obtidos",
 
     skill_0_title: "Ciência de Dados e Inteligência Artificial",
     skill_0_desc_0:

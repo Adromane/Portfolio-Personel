@@ -9,6 +9,7 @@ const translations = {
     experience: "Expérience",
     projects: "Projets",
     contact: "Contact",
+    visit_website: "Visiter le site",
 
     education_title: "Formation",
     education_subtitle: "Qualifications et certifications de base",

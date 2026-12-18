@@ -12,7 +12,7 @@ const seo = {
     "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
   og: {
     title: "Patrick Vieira Portfolio",
-    type: "website", 
+    type: "website",
     url: "http://ashutoshhathidara.com/",
   },
 };
@@ -143,9 +143,7 @@ const skills = {
             color: "#1572B6",
           },
         },
-        {
-
-        },
+        {},
         {
           skillName: "JavaScript",
           fontAwesomeClassname: "simple-icons:javascript",
@@ -244,7 +242,6 @@ const skills = {
             color: "#1488C6",
           },
         },
-
       ],
     },
     {
@@ -298,28 +295,87 @@ const degrees = {
   degrees: [
     {
       title: "Université Catholique de l'Afrique de l'Ouest (UCAO)",
+      title_fr: "Université Catholique de l'Afrique de l'Ouest (UCAO)",
+      title_pt: "Université Catholique de l'Afrique de l'Ouest (UCAO)",
+      title_en: "Catholic University of West Africa (UCAO)",
+
       subtitle: "MASTER SPÉCIALISÉ EN INFORMATIQUE DE GESTION",
+      subtitle_fr: "MASTER SPÉCIALISÉ EN INFORMATIQUE DE GESTION",
+      subtitle_pt: "MESTRADO ESPECIALIZADO EM INFORMÁTICA DE GESTÃO",
+      subtitle_en:
+        "SPECIALIZED MASTER'S DEGREE IN MANAGEMENT INFORMATION SYSTEMS",
+
       logo_path: "1622120545040-removebg-preview.png",
       alt_name: "Institut Supérieur de Gestion Saint Michel",
       duration: "2023-2024",
+
       descriptions: [
         "⚡J'ai étudié les sujets de base du génie logiciel comme les algorithmes, les SGBD, les systèmes d'exploitation, etc.",
-        "⚡En dehors de cela, j'ai suivi des cours sur les sciences de la programmation telles que HTM, CSS, Node js, React et Js, le cloud computing et le développement Front-end et Backend",
-        "⚡Systèmes de gestion de bases de données : SQL, Oracle, MySQL et Capacité à travailler en équipe et à collaborer avec différents domaines.",
+        "⚡En dehors de cela, j'ai suivi des cours sur les sciences de la programmation telles que HTML, CSS, Node.js, React et JavaScript, le cloud computing et le développement Front-end et Backend.",
+        "⚡Systèmes de gestion de bases de données : SQL, Oracle, MySQL et capacité à travailler en équipe et à collaborer avec différents domaines.",
       ],
+
+      descriptions_fr: [
+        "⚡J'ai étudié les sujets de base du génie logiciel comme les algorithmes, les SGBD et les systèmes d'exploitation.",
+        "⚡J'ai également suivi des cours en HTML, CSS, Node.js, React, JavaScript, Cloud Computing et développement Front-end et Backend.",
+        "⚡J'ai approfondi mes connaissances en systèmes de gestion de bases de données : SQL, Oracle et MySQL, ainsi que ma capacité à travailler en équipe.",
+      ],
+
+      descriptions_pt: [
+        "⚡Estudei os fundamentos da engenharia de software, como algoritmos, sistemas de gestão de bases de dados e sistemas operativos.",
+        "⚡Também frequentei cursos de HTML, CSS, Node.js, React, JavaScript, Cloud Computing e desenvolvimento Front-end e Backend.",
+        "⚡Aprofundei os meus conhecimentos em sistemas de gestão de bases de dados: SQL, Oracle e MySQL, bem como a capacidade de trabalhar em equipa.",
+      ],
+
+      descriptions_en: [
+        "⚡Studied fundamental software engineering topics such as algorithms, database management systems and operating systems.",
+        "⚡Also studied HTML, CSS, Node.js, React, JavaScript, Cloud Computing and Front-end and Back-end development.",
+        "⚡Developed knowledge of database management systems, including SQL, Oracle and MySQL, as well as teamwork and collaboration.",
+      ],
+
       website_link: "https://www.st-michel.sn/",
     },
+
     {
       title: "Université Catholique de l'Afrique de l'Ouest (UCAO)",
+      title_fr: "Université Catholique de l'Afrique de l'Ouest (UCAO)",
+      title_pt: "Université Catholique de l'Afrique de l'Ouest (UCAO)",
+      title_en: "Catholic University of West Africa (UCAO)",
+
       subtitle: "LICENCE PROFESSIONNELLE EN INFORMATIQUE DE GESTION",
+      subtitle_fr: "LICENCE PROFESSIONNELLE EN INFORMATIQUE DE GESTION",
+      subtitle_pt: "LICENCIATURA PROFISSIONAL EM INFORMÁTICA DE GESTÃO",
+      subtitle_en:
+        "PROFESSIONAL BACHELOR'S DEGREE IN MANAGEMENT INFORMATION SYSTEMS",
+
       logo_path: "1622120545040-removebg-preview.png",
       alt_name: "Institut Supérieur de Gestion Saint Michel",
       duration: "2020 - 2022",
+
       descriptions: [
         "⚡ J'ai étudié les sujets de base du génie logiciel comme les algorithmes, les SGBD, les systèmes d'exploitation, etc.",
         "⚡ En dehors de cela, j'ai appris les aspects fondamentaux du domaine de l’informatique de gestion, le programme intègre les nouveaux contextes reliés aux domaines des affaires électroniques et l’organisation des entreprises en réseaux informatiques, la gestion spécialisée de bases de données et le développement de sites web.",
         "⚡ Développement et implémentation d'applications Web en utilisant HTML, CSS et JavaScript et Implémentation de fonctionnalités back-end en utilisant PHP et MySQL.",
       ],
+
+      descriptions_fr: [
+        "⚡J'ai étudié les fondamentaux du génie logiciel, notamment les algorithmes, les systèmes de gestion de bases de données et les systèmes d'exploitation.",
+        "⚡J'ai appris les fondamentaux de l'informatique de gestion, notamment le commerce électronique, l'organisation des entreprises en réseaux informatiques, la gestion des bases de données et le développement Web.",
+        "⚡Développement et implémentation d'applications Web avec HTML, CSS et JavaScript, ainsi que de fonctionnalités Back-end avec PHP et MySQL.",
+      ],
+
+      descriptions_pt: [
+        "⚡Estudei os fundamentos da engenharia de software, incluindo algoritmos, sistemas de gestão de bases de dados e sistemas operativos.",
+        "⚡Aprendi os fundamentos da informática de gestão, incluindo comércio eletrónico, organização de empresas em redes informáticas, gestão de bases de dados e desenvolvimento Web.",
+        "⚡Desenvolvimento e implementação de aplicações Web com HTML, CSS e JavaScript, bem como funcionalidades Back-end com PHP e MySQL.",
+      ],
+
+      descriptions_en: [
+        "⚡Studied software engineering fundamentals, including algorithms, database management systems and operating systems.",
+        "⚡Learned the fundamentals of management information systems, including e-commerce, business networking, database management and Web development.",
+        "⚡Developed and implemented Web applications using HTML, CSS and JavaScript, as well as Back-end features using PHP and MySQL.",
+      ],
+
       website_link: "https://www.st-michel.sn/",
     },
   ],
@@ -348,10 +404,9 @@ const experience = {
       title: "🚀Création et partage de contenu informatique",
       work: true,
       experiences: [
-
         {
           title: "💻 Création et partage de contenu informatique",
-          company: "Facebook", 
+          company: "Facebook",
           company_url: "https://www.facebook.com/profile.php?id=61566801371695",
           logo_path: "facebook_logo.png",
           duration: "June 2026 - actuelment",
@@ -369,7 +424,7 @@ const experience = {
           location: "Bissau",
           description:
             "Sur GitHub, je présente mes projets et travaux pratiques dans le domaine de l’informatique, notamment en développement web, administration systèmes et réseaux. J’y partage mon code, mes expérimentations et différentes solutions techniques développées au cours de mon apprentissage et de mes expériences.",
-          color: "#0879bf", 
+          color: "#0879bf",
         },
         {
           title: "📸 Suivez-moi sur Instagram",
@@ -385,7 +440,7 @@ const experience = {
         {
           title: "✨Linkedin",
           company: "linkedin",
-          company_url: "https://www.linkedin.com/company/freecopy/about/", 
+          company_url: "https://www.linkedin.com/company/freecopy/about/",
           logo_path: "linkedin_logo.png",
           duration: "june 2026-actuelment",
           location: "Bissau",
@@ -393,26 +448,25 @@ const experience = {
             " 💻 Sur LinkedIn, je présente mon parcours professionnel, mes compétences et mes expériences dans le domaine de l’informatique. Je partage également mes projets, mes apprentissages et des contenus liés au développement web, à l’administration des systèmes et aux infrastructures réseau.",
           color: "#fc1f20",
         },
-        
       ],
     },
     {
-  title: "🎓 Stage professionnel",
-  experiences: [
-    {
-      title: "Stagiaire — Service de Contrôle et Fiscalisation",
-      company: "Administration des Ports de Guinée-Bissau (APGB)",
-      company_url: "https://www.apgbports.com/?utm_source=chatgpt.com",
-      logo_path: "apgb_logo.png",
-      duration: "Juillet 2026 - Actuellement",
-      location: "Av. Amílcar Cabral, Porto de Bissau, Bissau, Guiné-Bissau",
-      description:
-        "Dans le cadre de mon stage professionnel à l’Administration des Ports de Guinée-Bissau (APGB), j’intègre actuellement le Service de Contrôle et Fiscalisation, où je participe aux différentes activités liées au contrôle, au suivi et au traitement des informations relatives aux opérations portuaires.",
-      color: "#0071C5",
+      title: "🎓 Stage professionnel",
+      experiences: [
+        {
+          title: "Stagiaire — Service de Contrôle et Fiscalisation",
+          company: "Administration des Ports de Guinée-Bissau (APGB)",
+          company_url: "https://www.apgbports.com/?utm_source=chatgpt.com",
+          logo_path: "apgb_logo.png",
+          duration: "Juillet 2026 - Actuellement",
+          location: "Av. Amílcar Cabral, Porto de Bissau, Bissau, Guiné-Bissau",
+          description:
+            "Dans le cadre de mon stage professionnel à l’Administration des Ports de Guinée-Bissau (APGB), j’intègre actuellement le Service de Contrôle et Fiscalisation, où je participe aux différentes activités liées au contrôle, au suivi et au traitement des informations relatives aux opérations portuaires.",
+          color: "#0071C5",
+        },
+      ],
     },
-  ],
-},
-  {
+    {
       title: "Volunteerships",
       experiences: [
         // {

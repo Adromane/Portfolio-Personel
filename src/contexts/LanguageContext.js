@@ -136,7 +136,9 @@ export function LanguageProvider({ children }) {
   };
 
   const t = (key) => {
-    return translations[language]?.[key] || translations.fr[key] || key;
+    const translation = translations[language];
+
+    return translation && translation[key] ? translation[key] : `[${key}]`;
   };
 
   return (

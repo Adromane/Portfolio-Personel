@@ -6,15 +6,19 @@ import { Accordion, Panel } from "baseui/accordion";
 class ExperienceAccordion extends Component {
   render() {
     const theme = this.props.theme;
+    const language = this.props.language;
+
     return (
       <div className="experience-accord">
         <Accordion>
           {this.props.sections.map((section) => {
+            const sectionTitle = section[`title_${language}`] || section.title;
+
             return (
               <Panel
                 className="accord-panel"
-                title={section["title"]}
-                key={section["title"]}
+                title={sectionTitle}
+                key={section.title}
                 overrides={{
                   Header: {
                     style: () => ({
@@ -37,9 +41,16 @@ class ExperienceAccordion extends Component {
                   },
                 }}
               >
-{section["experiences"].map((experience,index) => {
+                {section.experiences.map((experience, index) => {
                   return (
-                    <ExperienceCard index={index} totalCards={section["experiences"].length} experience={experience} theme={theme} />
+                    <ExperienceCard
+                      key={`${section.title}-${index}`}
+                      index={index}
+                      totalCards={section.experiences.length}
+                      experience={experience}
+                      theme={theme}
+                      language={language}
+                    />
                   );
                 })}
               </Panel>

@@ -424,15 +424,36 @@ const experience = {
       experiences: [
         {
           title: "💻 Création et partage de contenu informatique",
+          title_fr: "💻 Création et partage de contenu informatique",
+          title_pt: "💻 Criação e partilha de conteúdos informáticos",
+          title_en: "💻 IT Content Creation and Sharing",
+
           company: "Facebook",
           company_url: "https://www.facebook.com/profile.php?id=61566801371695",
           logo_path: "facebook_logo.png",
-          duration: "June 2026 - actuelment",
+
+          duration: "June 2026 - actuellement",
+          duration_fr: "Juin 2026 - Aujourd'hui",
+          duration_pt: "Junho de 2026 - Atualmente",
+          duration_en: "June 2026 - Present",
+
           location: "Bissau",
+
           description:
-            "🚀Création et publication régulière de contenus autour de l'informatique,des systèmes et réseaux, de la cybersécurité, du développement web et des nouvelles technologies. Cette activité me permet de partager mes connaissances, de développer ma présence professionnelle en ligne et de rester en veille sur les évolutions technologiques.",
+            "Création et publication régulière de contenus autour de l'informatique, des systèmes et réseaux, de la cybersécurité, du développement web et des nouvelles technologies.",
+
+          description_fr:
+            "Création et publication régulière de contenus autour de l'informatique, des systèmes et réseaux, de la cybersécurité, du développement web et des nouvelles technologies. Cette activité me permet de partager mes connaissances et de développer ma présence professionnelle en ligne.",
+
+          description_pt:
+            "Criação e publicação regular de conteúdos sobre informática, sistemas e redes, cibersegurança, desenvolvimento web e novas tecnologias. Esta atividade permite-me partilhar os meus conhecimentos e desenvolver a minha presença profissional online.",
+
+          description_en:
+            "Regular creation and publication of content about IT, systems and networks, cybersecurity, web development and new technologies. This activity allows me to share my knowledge and develop my professional online presence.",
+
           color: "#0879bf",
         },
+
         {
           title: "👨‍💻 Explorez mon GitHub",
           company: "Github",

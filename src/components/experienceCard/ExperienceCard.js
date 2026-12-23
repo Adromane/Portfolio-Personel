@@ -1,71 +1,132 @@
 import React, { Component } from "react";
-import Header from "../../components/header/Header";
-import Footer from "../../components/footer/Footer";
-import TopButton from "../../components/topButton/TopButton";
-import ExperienceAccordion from "../../containers/experienceAccordion/ExperienceAccordion.js";
-import "./Experience.css";
-import { experience } from "../../portfolio.js";
+import "./ExperienceCard.css";
 import { Fade } from "react-reveal";
-import ExperienceImg from "./ExperienceImg";
-import { LanguageContext } from "../../contexts/LanguageContext";
 
-class Experience extends Component {
-  static contextType = LanguageContext;
-
+class ExperienceCard extends Component {
   render() {
+    const experience = this.props.experience;
+    const index = this.props.index;
+    const totalCards = this.props.totalCards;
     const theme = this.props.theme;
-    const language = this.context.language;
+    const language = this.props.language;
 
-    const getText = (item, key) => item[`${key}_${language}`] || item[key];
+    const getText = (key) =>
+      experience[`${key}_${language}`] || experience[key];
 
     return (
-      <div className="experience-main">
-        <Header theme={theme} />
+      <div
+        className="experience-list-item"
+        style={{ marginTop: index === 0 ? 30 : 50 }}
+      >
+        <Fade left duration={2000} distance="40px">
+          <div className="experience-card-logo-div">
+            <img
+              className="experience-card-logo"
+              src={require(`../../assests/images/${experience.logo_path}`)}
+              alt=""
+            />
+          </div>
+        </Fade>
 
-        <div className="basic-experience">
-          <Fade bottom duration={2000} distance="40px">
-            <div className="experience-heading-div">
-              <div className="experience-heading-img-div">
-                <ExperienceImg theme={theme} />
-              </div>
+        <div className="experience-card-stepper">
+          <div
+            style={{
+              width: 20,
+              height: 20,
+              backgroundColor: `${theme.headerColor}`,
+              borderRadius: 50,
+              zIndex: 100,
+            }}
+          />
 
-              <div className="experience-heading-text-div">
-                <h1
-                  className="experience-heading-text"
-                  style={{ color: theme.text }}
-                >
-                  {getText(experience, "title")}
-                </h1>
-
-                <h3
-                  className="experience-heading-sub-text"
-                  style={{ color: theme.text }}
-                >
-                  {getText(experience, "subtitle")}
-                </h3>
-
-                <p
-                  className="experience-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
-                >
-                  {getText(experience, "description")}
-                </p>
-              </div>
-            </div>
-          </Fade>
+          {index !== totalCards - 1 && (
+            <div
+              style={{
+                height: 190,
+                width: 2,
+                backgroundColor: `${theme.headerColor}`,
+                position: "absolute",
+                marginTop: 20,
+              }}
+            />
+          )}
         </div>
 
-        <ExperienceAccordion
-          sections={experience.sections}
-          theme={theme}
-          language={language}
-        />
+        <Fade right duration={2000} distance="40px">
+          <div style={{ display: "flex", flexDirection: "row" }}>
+            <div
+              className="arrow-left"
+              style={{ borderRight: `10px solid ${theme.body}` }}
+            />
 
-        <Footer theme={theme} onToggle={this.props.onToggle} />
-        <TopButton theme={theme} />
+            <div
+              className="experience-card"
+              style={{ background: `${theme.body}` }}
+            >
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "row",
+                  justifyContent: "space-between",
+                }}
+              >
+                <div>
+                  <h3
+                    className="experience-card-title"
+                    style={{ color: theme.text }}
+                  >
+                    {getText("title")}
+                  </h3>
+
+                  <p
+                    className="experience-card-company"
+                    style={{ color: theme.text }}
+                  >
+                    <a
+                      href={experience.company_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {experience.company}
+                    </a>
+                  </p>
+                </div>
+
+                <div>
+                  <div className="experience-card-heading-right">
+                    <p
+                      className="experience-card-duration"
+                      style={{ color: theme.secondaryText }}
+                    >
+                      {getText("duration")}
+                    </p>
+
+                    <p
+                      className="experience-card-location"
+                      style={{ color: theme.secondaryText }}
+                    >
+                      {experience.location}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "flex-start",
+                  marginTop: 20,
+                }}
+              >
+                <div className="repo-description" />
+                {getText("description")}
+              </div>
+            </div>
+          </div>
+        </Fade>
       </div>
     );
   }
 }
 
-export default Experience;
+export default ExperienceCard;

@@ -417,8 +417,6 @@ const experience = {
     "In addition to my academic background, I regularly work on practical projects in systems administration, computer networks and web development. This continuous learning approach helps me strengthen my technical skills, improve my analytical abilities and solve problems effectively.",
 
   header_image_path: "experience.svg",
-
-  header_image_path: "experience.svg",
   sections: [
     {
       title: "🚀Création et partage de contenu informatique",

@@ -6,7 +6,7 @@ import { Accordion, Panel } from "baseui/accordion";
 class ExperienceAccordion extends Component {
   render() {
     const theme = this.props.theme;
-    const language = this.props.language || "fr";
+    const language = this.props.language;
 
     return (
       <div className="experience-accord">

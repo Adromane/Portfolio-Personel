@@ -395,9 +395,29 @@ const certifications = {
 // Experience Page
 const experience = {
   title: "Experience",
+  title_fr: "Expérience",
+  title_pt: "Experiência",
+  title_en: "Experience",
+
   subtitle: "Travail",
+  subtitle_fr: "Expérience professionnelle",
+  subtitle_pt: "Experiência profissional",
+  subtitle_en: "Professional Experience",
+
   description:
-    "En complément de mon parcours académique, je réalise régulièrement des projets pratiques en administration systèmes, réseaux informatiques et développement web. Cette démarche d'apprentissage continu me permet de renforcer mes compétences techniques, d'améliorer ma capacité d'analyse et de résoudre efficacement des problèmes dans des environnements réels....",
+    "En complément de mon parcours académique, je réalise régulièrement des projets pratiques en administration systèmes, réseaux informatiques et développement web. Cette démarche d'apprentissage continu me permet de renforcer mes compétences techniques, d'améliorer ma capacité d'analyse et de résoudre efficacement des problèmes dans des environnements réels.",
+
+  description_fr:
+    "En complément de mon parcours académique, je réalise régulièrement des projets pratiques en administration systèmes, réseaux informatiques et développement web. Cette démarche d'apprentissage continu me permet de renforcer mes compétences techniques, d'améliorer ma capacité d'analyse et de résoudre efficacement des problèmes dans des environnements réels.",
+
+  description_pt:
+    "Complementando o meu percurso académico, realizo regularmente projetos práticos em administração de sistemas, redes informáticas e desenvolvimento web. Esta aprendizagem contínua permite-me reforçar as minhas competências técnicas, melhorar a minha capacidade de análise e resolver problemas de forma eficaz.",
+
+  description_en:
+    "In addition to my academic background, I regularly work on practical projects in systems administration, computer networks and web development. This continuous learning approach helps me strengthen my technical skills, improve my analytical abilities and solve problems effectively.",
+
+  header_image_path: "experience.svg",
+
   header_image_path: "experience.svg",
   sections: [
     {

@@ -8,16 +8,17 @@ class ExperienceCard extends Component {
     const index = this.props.index;
     const totalCards = this.props.totalCards;
     const theme = this.props.theme;
-    const language = this.props.language;
+    const language = this.props.language || "fr";
 
     const getText = (key) => {
-      const translatedText = experience[`${key}_${language}`];
+      const translatedKey = `${key}_${language}`;
 
-      console.log("Langue :", language);
-      console.log("Clé :", key);
-      console.log("Traduction :", translatedText);
-
-      return translatedText || experience[key];
+      return (
+        experience[translatedKey] ||
+        experience[`${key}_fr`] ||
+        experience[key] ||
+        ""
+      );
     };
 
     return (
@@ -40,7 +41,7 @@ class ExperienceCard extends Component {
             style={{
               width: 20,
               height: 20,
-              backgroundColor: `${theme.headerColor}`,
+              backgroundColor: theme.headerColor,
               borderRadius: 50,
               zIndex: 100,
             }}
@@ -51,7 +52,7 @@ class ExperienceCard extends Component {
               style={{
                 height: 190,
                 width: 2,
-                backgroundColor: `${theme.headerColor}`,
+                backgroundColor: theme.headerColor,
                 position: "absolute",
                 marginTop: 20,
               }}
@@ -66,10 +67,7 @@ class ExperienceCard extends Component {
               style={{ borderRight: `10px solid ${theme.body}` }}
             />
 
-            <div
-              className="experience-card"
-              style={{ background: `${theme.body}` }}
-            >
+            <div className="experience-card" style={{ background: theme.body }}>
               <div
                 style={{
                   display: "flex",

@@ -10,8 +10,15 @@ class ExperienceCard extends Component {
     const theme = this.props.theme;
     const language = this.props.language;
 
-    const getText = (key) =>
-      experience[`${key}_${language}`] || experience[key];
+    const getText = (key) => {
+      const translatedText = experience[`${key}_${language}`];
+
+      console.log("Langue :", language);
+      console.log("Clé :", key);
+      console.log("Traduction :", translatedText);
+
+      return translatedText || experience[key];
+    };
 
     return (
       <div
